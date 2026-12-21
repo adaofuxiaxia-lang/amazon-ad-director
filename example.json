@@ -1,0 +1,28 @@
+{
+  "style": "深蓝无衬线字，左前柔光",
+  "items": [
+    {
+      "id": "A+ 01",
+      "kind": "a+",
+      "size": "1464x600",
+      "reference": "样品 A 正面照",
+      "lock": "靛蓝杯身与银色杯沿",
+      "scene": "杯子置右，左侧留白放标题",
+      "copy": "Morning Ritual"
+    },
+    {
+      "id": "02",
+      "skip": true
+    },
+    {
+      "id": "S1",
+      "kind": "shot",
+      "size": "16:9",
+      "reference": "样品 A 正面照",
+      "lock": "杯沿轮廓",
+      "scene": "平视缓推，手把杯子放稳后停在杯沿特写",
+      "seconds": 2.5
+    }
+  ],
+  "total_seconds": 2.5
+}
